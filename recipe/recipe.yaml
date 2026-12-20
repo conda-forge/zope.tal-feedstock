@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.0"
+  version: "6.1"
 
 package:
   name: zope.tal
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.tal/zope_tal-${{ version }}.tar.gz
-  sha256: 726f1b6d46c5ce229ea0ee02138de0276de333c30853cd0a38b5981202ba3585
+  sha256: 70808791255538c98217c9d02f412b069551dec3d88dcd39a12acf103b663356
 
 build:
   number: 0
@@ -23,7 +23,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - zope.i18nmessageid
     - zope.interface
 
